@@ -1,0 +1,6 @@
+[submodule "app-accounting"]
+	path = app-accounting
+	url = https://github.com/meQlause/app-accounting.git
+[submodule "app-hr"]
+	path = app-hr
+	url = https://github.com/meQlause/app-hr.git
